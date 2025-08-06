@@ -57,6 +57,9 @@
 				  
 				  <div>
 					<h3>my second theme</h3>
+                    <#if customMessage??>
+                        <div class="alert alert-info">${customMessage}</div>
+                    </#if>
 				  </div>
 
                   <div id="kc-form-buttons" class="${properties.kcFormGroupClass!}">
